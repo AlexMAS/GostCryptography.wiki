@@ -1,1 +1,2 @@
-Welcome to the GostCryptography wiki!
+GostCryptography is .NET driver for [ViPNet CSP](http://www.infotecs.ru/) and [CryptoPro CSP](http://www.cryptopro.ru/).
+Provides abstractions for working with russian national cryptographic algorithms (GOST).
